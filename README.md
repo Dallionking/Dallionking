@@ -4,13 +4,13 @@ Founder of **Sigma AI Labs**. I build AI agent systems, trading tech, and the to
 
 ### What I'm building
 
-- **SigmaVue**: AI trading platform · [CLI](https://github.com/Sigma-Algo/sigmavue-cli)
-- **Sigma Protocol**: turn an idea into a planned, specced product · [repo](https://github.com/Dallionking/sigma-protocol-public)
+- **SigmaVue**: AI trading platform
 - **Sigma OS**: my agentic coding harness
-- **DM Setter**: AI Instagram DM setter in your voice · [repo](https://github.com/Dallionking/dm-setter-skill)
+- **Sigma Atlas**: community and education for AI builders
+- **Sigma Protocol**: turn an idea into a planned, specced product
 
 ### Stack
 
 TypeScript · Python · Next.js · Convex · Expo · Claude / Codex agents
 
-🌐 [dallionking.com](https://dallionking.com)
+🌐 [dallionking.com](https://dallionking.com) · [X](https://x.com/dallionking) · [LinkedIn](https://www.linkedin.com/in/dallionking)
